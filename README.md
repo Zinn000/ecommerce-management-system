@@ -34,7 +34,7 @@ The database contains six tables:
 
 ## Screenshots and Evidence
 
-The file `screenshots_database_evidence.pdf` contains the following evidence:
+The file `screenshots and evidence.pdf` contains the following evidence:
 
 1. EER Diagram – Page 9
 2. Database Tables – Page 10
