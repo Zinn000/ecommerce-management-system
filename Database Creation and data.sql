@@ -1,5 +1,5 @@
 
--- Create our e-commerce database
+-- Create e-commerce database
 CREATE DATABASE ecommerce_management;
 
 -- Select the database
