@@ -104,14 +104,9 @@ CREATE TABLE Payments (
 
 Show Tables;
 
-SHOW DATABASES;
 
 
-USE ecommerce_management;
-
--- =====================================
--- 1. INSERT 5 CUSTOMERS
--- =====================================
+-- 1. INSERT CUSTOMERS
 
 INSERT INTO Customers
 (first_name, last_name, email, phone, address)
@@ -123,9 +118,8 @@ VALUES
 ('David', 'Taylor', 'david.t@email.com', '07567890123', 'Cologne, Germany');
 
 
--- =====================================
--- 2. INSERT 5 CATEGORIES
--- =====================================
+
+-- 2. INSERT CATEGORIES
 
 INSERT INTO Categories
 (category_name, description)
@@ -137,9 +131,8 @@ VALUES
 ('Sports', 'Sports equipment and accessories');
 
 
--- =====================================
--- 3. INSERT 10 PRODUCTS
--- =====================================
+
+-- 3. INSERT PRODUCTS
 
 INSERT INTO Products
 (category_id, product_name, description, price, stock_quantity)
@@ -156,9 +149,8 @@ VALUES
 (5, 'Football', 'Standard size football', 24.99, 35);
 
 
--- =====================================
--- 4. INSERT 5 ORDERS
--- =====================================
+
+-- 4. INSERT ORDERS
 
 INSERT INTO Orders
 (customer_id, status, total_amount)
@@ -170,9 +162,8 @@ VALUES
 (5, 'Pending', 649.97);
 
 
--- =====================================
--- 5. INSERT 11 ORDER ITEMS
--- =====================================
+
+-- 5. INSERT ORDER ITEMS
 
 INSERT INTO Order_Items
 (order_id, product_id, quantity, unit_price)
@@ -199,9 +190,8 @@ VALUES
 (5, 10, 2, 24.99);
 
 
--- =====================================
--- 6. INSERT 5 PAYMENTS
--- =====================================
+
+-- 6. INSERT PAYMENTS
 
 INSERT INTO Payments
 (order_id, amount, payment_method, payment_status)
